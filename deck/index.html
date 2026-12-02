@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Projeto Lanzoni — Apresentação</title>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+@page{size:1920px 1080px;margin:0}
+:root{--gold:#c9ad7a;--ink:#f1f0ec;--mut:#9b9aa2;--ln:#ffffff22}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{background:#050506}
+body{font-family:Inter,sans-serif;color:var(--ink);-webkit-font-smoothing:antialiased}
+.s{width:1920px;height:1080px;position:relative;overflow:hidden;background:#0a0a0b;page-break-after:always;break-after:page}
+.s:last-child{page-break-after:auto}
+@media screen{body{display:grid;gap:40px;justify-content:center;padding:40px 0}.s{transform-origin:top left}}
+.bg{position:absolute;inset:0;background-size:cover;background-position:center}
+.sh{position:absolute;inset:0}
+.l{background:linear-gradient(90deg,#0a0a0bf7 0%,#0a0a0bd9 38%,#0a0a0b55 75%,#0a0a0b22)}
+.b{background:linear-gradient(0deg,#0a0a0bfa 0%,#0a0a0bb0 40%,#0a0a0b33)}
+.f{background:#0a0a0bc4}
+.c{position:absolute;inset:0;padding:120px 140px;display:flex;flex-direction:column;justify-content:flex-end}
+.top{justify-content:flex-start}.mid{justify-content:center}
+.serif{font-family:'Cormorant Garamond',Georgia,serif;font-weight:500;letter-spacing:-.005em}
+h1{font-family:'Cormorant Garamond',serif;font-weight:500;font-size:132px;line-height:.98;letter-spacing:-.01em}
+h2{font-family:'Cormorant Garamond',serif;font-weight:500;font-size:96px;line-height:1;letter-spacing:-.005em;max-width:1300px}
+.eb{font-size:24px;color:var(--gold);display:flex;align-items:center;gap:18px;margin-bottom:34px;letter-spacing:.02em}.eb:before{content:"";width:56px;height:1px;background:var(--gold)}
+.lead{font-size:34px;line-height:1.45;color:#d9d8d3;max-width:1050px;font-weight:300;margin-top:34px}
+.mark{position:absolute;top:84px;left:140px;display:flex;align-items:center;gap:22px;font-family:Georgia,serif;letter-spacing:.2em;font-size:17px;color:#ffffffcc;z-index:2}
+.mark b{font-size:44px;letter-spacing:.02em;color:#fff;border-right:1px solid #ffffff70;padding-right:22px;font-weight:400}
+.pg{position:absolute;bottom:64px;right:140px;font-size:18px;color:#ffffff70;z-index:2;letter-spacing:.08em}
+.list{display:grid;gap:0;margin-top:56px;max-width:1300px}
+.list div{display:flex;gap:28px;align-items:baseline;border-top:1px solid var(--ln);padding:24px 0;font-size:32px;font-weight:300;color:#e7e6e1}
+.list div i{font-style:normal;color:var(--gold);font-size:22px;min-width:40px}
+.cols{display:grid;gap:56px 64px;margin-top:70px}
+.c3{grid-template-columns:repeat(3,1fr)}.c2{grid-template-columns:repeat(2,1fr)}.c4{grid-template-columns:repeat(4,1fr)}
+.col{border-top:1px solid var(--gold);padding-top:26px}
+.col h3{font-family:'Cormorant Garamond',serif;font-weight:500;font-size:46px;line-height:1.05;margin-bottom:14px}
+.col p{font-size:23px;line-height:1.5;color:var(--mut);font-weight:300}
+.split{position:absolute;inset:0;display:grid;grid-template-columns:800px 1fr;gap:0}
+.split .tx{padding:120px 70px 120px 140px;display:flex;flex-direction:column;justify-content:center}
+.split .tx h2{font-size:78px}
+.split .tx .lead{font-size:27px;margin-top:26px}
+.split .tx .list{margin-top:34px}.split .tx .list div{font-size:25px;padding:17px 0}
+.shot{display:flex;align-items:center;justify-content:flex-start;padding:90px 0 90px 30px;position:relative}
+.shot img{width:1080px;border-radius:18px;border:1px solid #ffffff26;box-shadow:0 50px 120px #000000c0;display:block}
+.shot .glow{position:absolute;right:-200px;top:50%;width:900px;height:900px;transform:translateY(-50%);background:radial-gradient(closest-side,#c9ad7a22,transparent)}
+.big{font-family:'Cormorant Garamond',serif;font-size:220px;line-height:.9;color:#fff;font-weight:400}
+.tl{display:grid;grid-template-columns:repeat(6,1fr);gap:28px;margin-top:80px;position:relative}
+.tl:before{content:"";position:absolute;top:13px;left:0;right:0;height:1px;background:var(--ln)}
+.tl div{position:relative;padding-top:52px}
+.tl div:before{content:"";position:absolute;top:4px;left:0;width:19px;height:19px;border-radius:50%;background:#0a0a0b;border:2px solid var(--gold)}
+.tl b{display:block;font-family:'Cormorant Garamond',serif;font-weight:500;font-size:36px;line-height:1.05;margin-bottom:12px}
+.tl span{font-size:20px;color:var(--mut);line-height:1.45;font-weight:300}
+.brands{display:grid;grid-template-columns:repeat(2,1fr);gap:28px;margin-top:64px}
+.brand{border:1px solid var(--ln);border-radius:16px;padding:40px 44px;background:linear-gradient(180deg,#151517,#0f0f11);position:relative;overflow:hidden}
+.brand:after{content:"";position:absolute;left:0;top:0;bottom:0;width:4px;background:var(--a)}
+.brand small{font-size:15px;letter-spacing:.34em;color:#ffffff90}
+.brand b{display:block;font-family:'Cormorant Garamond',serif;font-weight:500;font-size:68px;line-height:1;margin:8px 0 14px;letter-spacing:.04em}
+.brand p{font-size:24px;color:#cfcec9;font-weight:300;font-style:italic;font-family:'Cormorant Garamond',serif;font-size:31px}
+.ref{display:grid;grid-template-columns:repeat(3,1fr);gap:0 64px;margin-top:56px}
+.ref div{border-top:1px solid var(--ln);padding:22px 0}
+.ref b{font-size:27px;font-weight:500;display:block}.ref span{font-size:21px;color:var(--mut);font-weight:300}
+.inv{display:grid;grid-template-columns:1fr 1.15fr;gap:70px;margin-top:64px;align-items:stretch}
+.inv .mk div{border-top:1px solid var(--ln);padding:26px 0}.inv .mk b{display:block;font-family:'Cormorant Garamond',serif;font-weight:500;font-size:64px;line-height:1;color:#cfcec9}.inv .mk span{font-size:22px;color:var(--mut);font-weight:300}
+.inv .px{border:1px solid var(--gold);border-radius:20px;padding:46px 52px;background:linear-gradient(180deg,#17150f,#0f0f11)}
+.inv .px b{display:block;font-family:'Cormorant Garamond',serif;font-weight:500;font-size:132px;line-height:.95;color:#fff}
+.inv .px .ln{border-top:1px solid var(--ln);margin:30px 0 24px}
+.inv .px p{font-size:26px;color:#d9d8d3;font-weight:300}
+.tight .list div{padding:15px 0;font-size:27px}
+.gt{margin-top:44px;font-size:19px}.gt .r{display:grid;grid-template-columns:520px 1fr;align-items:center;gap:24px;padding:9px 0;border-top:1px solid var(--ln)}
+.gt .tr{position:relative;height:26px}.gt .b{position:absolute;top:3px;height:20px;border-radius:5px;background:linear-gradient(90deg,#8a7350,var(--gold))}.gt .b.o{background:transparent;border:1.5px dashed var(--gold)}
+.gt .wk{display:grid;grid-template-columns:520px 1fr;gap:24px;color:var(--mut);font-size:15px;padding-bottom:6px}.gt .wk>div{position:relative;height:18px}.gt .wk span{position:absolute;transform:translateX(-50%)}
+.gt .mk{position:absolute;top:-6px;bottom:-6px;width:0;border-left:1.5px solid #ffffff55}
+.ms{display:flex;gap:48px;margin-top:34px}.ms div{border-top:2px solid var(--gold);padding-top:14px}.ms b{display:block;font-family:'Cormorant Garamond',serif;font-weight:500;font-size:54px;line-height:1}.ms span{font-size:20px;color:var(--mut)}
+.note{position:absolute;bottom:64px;left:140px;font-size:17px;color:#ffffff66;z-index:2;max-width:1300px}
+.url{text-decoration:none;display:inline-block;margin-top:56px;font-size:30px;border:1px solid var(--gold);color:var(--gold);padding:20px 34px;border-radius:999px;letter-spacing:.01em}
+</style>
+</head>
+<body>
+
+<!-- 1 capa -->
+<section class="s"><div class="bg" style="background-image:url('https://images.unsplash.com/photo-1662122849254-ee3cb9f6bfa8?auto=format&fit=crop&w=2400&q=80')"></div><div class="sh l"></div>
+<div class="mark"><b>LZ</b>LANZONI ADVOCACIA<br>&amp; ASSESSORIA JURÍDICA</div>
+<div class="c"><p class="eb">Proposta de transformação digital</p><h1>Projeto Lanzoni</h1><p class="lead" style="font-size:40px;color:#fff">Ecossistema Digital de Gestão e Inteligência Jurídica</p><p style="margin-top:70px;font-size:22px;color:var(--mut);letter-spacing:.04em">Desenvolve Estratégias Empresariais · Novembro de 2026</p></div></section>
+
+<!-- 2 a lanzoni -->
+<section class="s"><div class="bg" style="background-image:url('https://images.unsplash.com/photo-1789430909939-ca6d1922db90?auto=format&fit=crop&w=2400&q=80')"></div><div class="sh l"></div>
+<div class="mark"><b>LZ</b></div><div class="pg">01</div>
+<div class="c mid"><p class="eb">O escritório</p><h2>Uma referência em Direito Público.</h2>
+<div class="list" style="max-width:1000px"><div><i>—</i>Licitações, contratos administrativos e Tribunais de Contas</div><div><i>—</i>Infraestrutura, concessões e Parcerias Público-Privadas</div><div><i>—</i>Compliance, improbidade e assessoria empresarial</div><div><i>—</i>Treinamentos e formação de pregoeiros</div></div></div></section>
+
+<!-- 3 desafio -->
+<section class="s"><div class="bg" style="background-image:url('https://images.unsplash.com/photo-1794295508973-5d4ebe66ce0b?auto=format&fit=crop&w=2400&q=80')"></div><div class="sh f"></div>
+<div class="mark"><b>LZ</b></div><div class="pg">02</div>
+<div class="c mid"><p class="eb">O desafio</p><h2 style="max-width:1500px">O conhecimento é excelente.<br>A operação pode acompanhar.</h2>
+<div class="cols c4" style="margin-top:90px"><div class="col"><h3>Canais soltos</h3><p>Demandas chegam por e-mail, telefone e WhatsApp, sem registro único.</p></div><div class="col"><h3>Cliente no escuro</h3><p>Para saber o andamento, o cliente precisa perguntar.</p></div><div class="col"><h3>Dados espalhados</h3><p>Prazos, documentos e processos em lugares diferentes.</p></div><div class="col"><h3>Saber nas pessoas</h3><p>Teses e modelos dependem de quem os produziu.</p></div></div></div></section>
+
+<!-- 4 diagnostico -->
+<section class="s"><div class="bg" style="background-image:url('https://images.unsplash.com/photo-1750131164894-a363d0bc4af6?auto=format&fit=crop&w=2400&q=80')"></div><div class="sh l"></div>
+<div class="mark"><b>LZ</b></div><div class="pg">03</div>
+<div class="c mid"><p class="eb">Diagnóstico do site atual · 29/11/2026</p><h2>O que o site mostra hoje.</h2>
+<div class="list" style="max-width:1050px"><div><i>01</i>Área de Licitações ainda baseada na Lei 8.666/93</div><div><i>02</i>E-mail de contato truncado na página Fale Conosco</div><div><i>03</i>Sem política de privacidade nem gestão de cookies</div><div><i>04</i>Sem portal do cliente e sem central de conteúdos</div></div></div></section>
+
+<!-- 5 posicionamento -->
+<section class="s" style="background:radial-gradient(ellipse at 70% 40%,#1a1712,#0a0a0b 60%)">
+<div class="mark"><b>LZ</b></div><div class="pg">04</div>
+<div class="c mid"><p class="eb">A proposta</p><h2 style="font-size:124px;max-width:1600px">Não é um software pronto.<br><span style="color:var(--gold);font-style:italic">É a plataforma da Lanzoni.</span></h2>
+<p class="lead" style="max-width:1250px">Uma infraestrutura tecnológica proprietária, construída com o escritório: sua identidade, sua especialização, seus processos, seu atendimento próximo e suas exigências de sigilo e governança.</p><p class="lead" style="color:var(--gold);margin-top:26px">Totalmente moldável: cada módulo entra, sai ou muda conforme a necessidade da LZ.</p></div></section>
+
+<!-- 6 ambientes -->
+<section class="s"><div class="mark"><b>LZ</b></div><div class="pg">05</div>
+<div class="c mid"><p class="eb">Arquitetura</p><h2>Seis ambientes. Uma base de dados.</h2>
+<div class="cols c3"><div class="col"><h3>Público</h3><p>Site institucional, conteúdos, treinamentos e pedidos de atendimento ligados ao CRM.</p></div><div class="col"><h3>Cliente</h3><p>Portal com chamados, prazos, processos, documentos, relatórios e WhatsApp.</p></div><div class="col"><h3>Interno</h3><p>Central de trabalho da equipe, distribuição, fluxos e controladoria.</p></div><div class="col"><h3>Estratégico</h3><p>Painel dos sócios com os números do escritório em tempo real.</p></div><div class="col"><h3>Inteligência</h3><p>Agentes de IA e base de conhecimento, sempre com revisão humana.</p></div><div class="col"><h3>Administração</h3><p>Permissões, trilha de auditoria, segurança e LGPD.</p></div></div></div></section>
+
+<!-- 7 portal -->
+<section class="s"><div class="mark"><b>LZ</b></div><div class="pg">06</div>
+<div class="split"><div class="tx"><p class="eb">Portal do cliente</p><h2>O cliente acompanha tudo. Sem precisar ligar.</h2>
+<div class="list"><div><i>—</i>Chamados com protocolo e prazo</div><div><i>—</i>21 tipos de demanda, cada um com formulário próprio</div><div><i>—</i>Andamentos dos processos explicados pela IA, em linguagem simples</div><div><i>—</i>Relatórios executivos</div></div></div>
+<div class="shot"><div class="glow"></div><img src="shots/cliente.jpg" alt=""></div></div></section>
+
+<!-- 8 whatsapp -->
+<section class="s"><div class="mark"><b>LZ</b></div><div class="pg">07</div>
+<div class="split"><div class="tx"><p class="eb">Atendimento pelo WhatsApp</p><h2>O escritório no canal que o cliente já usa.</h2>
+<div class="list"><div><i>—</i>Abre chamado e recebe o protocolo na hora</div><div><i>—</i>Consulta andamento, prazos e pendências</div><div><i>—</i>Recebe avisos a cada mudança de etapa</div><div><i>—</i>Tudo registrado no chamado e na auditoria</div></div></div>
+<div class="shot"><div class="glow"></div><img src="shots/whatsapp.jpg" alt=""></div></div></section>
+
+<!-- 9 interno -->
+<section class="s"><div class="mark"><b>LZ</b></div><div class="pg">08</div>
+<div class="split"><div class="tx"><p class="eb">Ambiente interno</p><h2>A central de trabalho da equipe.</h2>
+<div class="list"><div><i>—</i>Triagem e distribuição com prazo de atendimento</div><div><i>—</i>Processos judiciais e administrativos</div><div><i>—</i>Fluxos de trabalho em quadro</div><div><i>—</i>Documentos com versões e controle de acesso</div></div></div>
+<div class="shot"><div class="glow"></div><img src="shots/interno.jpg" alt=""></div></div></section>
+
+<!-- 10 ia -->
+<section class="s"><div class="mark"><b>LZ</b></div><div class="pg">09</div>
+<div class="split"><div class="tx"><p class="eb">Inteligência artificial</p><h2>IA a serviço do advogado.</h2>
+<div class="list"><div><i>—</i>Triagem automática de chamados</div><div><i>—</i>Leitura de edital com pontos críticos</div><div><i>—</i>Prazos em dias úteis e estrutura de minutas</div><div><i>—</i>Busca na base de conhecimento do escritório</div></div></div>
+<div class="shot"><div class="glow"></div><img src="shots/ia.jpg" alt=""></div></div></section>
+
+<!-- 11 executivo -->
+<section class="s"><div class="mark"><b>LZ</b></div><div class="pg">10</div>
+<div class="split"><div class="tx"><p class="eb">Painel dos sócios</p><h2>O escritório inteiro em uma tela.</h2>
+<p class="lead">Demandas ativas, prazos em risco, carga por advogado, oportunidades no funil, faturamento e indicadores por cliente, ligados aos demais módulos.</p></div>
+<div class="shot"><div class="glow"></div><img src="shots/executivo.jpg" alt=""></div></div></section>
+
+<!-- mapa -->
+<section class="s"><div class="mark"><b>LZ</b></div><div class="pg">11</div>
+<div class="split"><div class="tx"><p class="eb">Atuação nacional</p><h2>Todo o Brasil em um mapa.</h2>
+<p class="lead">Demandas, contratos acompanhados e o Tribunal de Contas de cada estado, num clique. A atuação nacional do escritório, visível para os sócios.</p></div>
+<div class="shot"><div class="glow"></div><img src="shots/mapa.jpg" alt=""></div></div></section>
+
+<!-- monitoramento -->
+<section class="s"><div class="mark"><b>LZ</b></div><div class="pg">12</div>
+<div class="split"><div class="tx"><p class="eb">Opcional · receita recorrente</p><h2>O cliente monitorado por inteiro.</h2>
+<div class="list"><div><i>—</i>Contratos: vigência, reajuste, repactuação e garantias</div><div><i>—</i>Judiciário, Tribunais de Contas e publicações oficiais</div><div><i>—</i>Sanções, multas, certidões e imprensa</div><div><i>—</i>Alertas pelo WhatsApp e por e-mail</div></div>
+<p class="lead" style="font-size:25px;color:var(--gold)">Módulo opcional, ativado por cliente. O escritório pode incluí-lo nos honorários de assessoria.</p><p style="font-size:19px;color:var(--mut);margin-top:18px;max-width:640px">Integração oficial onde o órgão oferece, leitura dos Diários Oficiais nos demais e cobertura implantada por etapas.</p></div>
+<div class="shot"><div class="glow"></div><img src="shots/monitoramento.jpg" alt=""></div></div></section>
+
+<!-- tribunais de contas -->
+<section class="s"><div class="bg" style="background-image:url('https://images.unsplash.com/photo-1789430909939-ca6d1922db90?auto=format&fit=crop&w=2400&q=80')"></div><div class="sh l"></div><div class="mark"><b>LZ</b></div><div class="pg">13</div>
+<div class="c mid tight" style="padding-top:170px"><p class="eb">Diferencial</p><h2 style="font-size:84px">Feita para quem atua nos Tribunais de Contas.</h2><p class="lead" style="margin-top:18px;font-size:29px">Softwares jurídicos de mercado são pensados principalmente para o Judiciário. A plataforma da LZ acompanha também os Tribunais de Contas.</p>
+<div class="list" style="max-width:1150px;margin-top:26px"><div><i>—</i>TCU: acompanhamento processual oficial e plataforma Conecta-TCU</div><div><i>—</i>TCE-SP: API pública de tramitação de processos</div><div><i>—</i>Demais tribunais: leitura diária dos Diários Oficiais por CNPJ, nome e número</div><div><i>—</i>Cada movimentação explicada pela IA ao cliente</div></div></div></section>
+
+<!-- 12 seguranca -->
+<section class="s"><div class="bg" style="background-image:url('https://images.unsplash.com/photo-1531087131490-07836ca4341d?auto=format&fit=crop&w=2400&q=80')"></div><div class="sh l"></div>
+<div class="mark"><b>LZ</b></div><div class="pg">14</div>
+<div class="c mid"><p class="eb">Sigilo e LGPD</p><h2>Segurança desde a base.</h2>
+<div class="list" style="max-width:1000px"><div><i>—</i>Permissões por perfil e segregação por cliente</div><div><i>—</i>Trilha de auditoria de cada ação</div><div><i>—</i>Autenticação em dois fatores e criptografia</div><div><i>—</i>Consentimento e política de retenção de documentos</div></div></div></section>
+
+<!-- 13 identidade -->
+<section class="s"><div class="mark"><b>LZ</b></div><div class="pg">15</div>
+<div class="split"><div class="tx"><p class="eb">Identidade</p><h2>Os sócios escolhem o nome da plataforma.</h2>
+<p class="lead">25 propostas, cada uma com logotipo, cores, tipografia e aplicação em todas as telas. Ao escolher, o sistema inteiro muda na hora, e a escolha é enviada à equipe do projeto.</p></div>
+<div class="shot"><div class="glow"></div><img src="shots/identidade.jpg" alt=""></div></div></section>
+
+<!-- 14 propostas -->
+<section class="s"><div class="mark"><b>LZ</b></div><div class="pg">16</div>
+<div class="c mid"><p class="eb">Algumas propostas</p><h2>Um nome à altura do escritório.</h2>
+<div class="brands"><div class="brand" style="--a:#b8975a"><small>LZ</small><b>OMNIA</b><p>Toda a inteligência do escritório. Uma única plataforma.</p></div><div class="brand" style="--a:#7f9b6e"><small>LZ</small><b>CIVITAS</b><p>Inteligência jurídica a serviço da estratégia.</p></div><div class="brand" style="--a:#9aa6b2"><small>LZ</small><b>VERITAS</b><p>Inteligência, confiança e precisão.</p></div><div class="brand" style="--a:#a8865a"><small>LZ</small><b>ATLAS</b><p>A estrutura inteligente de um escritório conectado.</p></div></div></div>
+<p class="note">Nomes sujeitos a busca de anterioridade no INPI antes da adoção.</p></section>
+
+<!-- 15 site -->
+<section class="s"><div class="mark"><b>LZ</b></div><div class="pg">17</div>
+<div class="split"><div class="tx"><p class="eb">Novo site institucional</p><h2>Um site à altura da reputação.</h2>
+<div class="list"><div><i>—</i>Conteúdo atualizado para a Lei 14.133/2021</div><div><i>—</i>Área do cliente e WhatsApp integrados</div><div><i>—</i>Treinamentos com inscrição online</div><div><i>—</i>Privacidade e regras da OAB</div></div></div>
+<div class="shot"><div class="glow"></div><img src="shots/site-novo.jpg" alt=""></div></div></section>
+
+<!-- antes e depois -->
+<section class="s"><div class="mark"><b>LZ</b></div><div class="pg">18</div>
+<div class="c top" style="padding-top:150px"><p class="eb">Site institucional</p><h2>Antes e depois.</h2>
+<div style="display:grid;grid-template-columns:1fr 1fr;gap:56px;margin-top:40px"><div><p style="font-size:22px;color:var(--mut);margin-bottom:16px">Hoje · lanzoni.adv.br</p><img src="shots/site-atual.jpg" style="width:100%;border-radius:14px;border:1px solid #ffffff26;display:block"><p style="font-size:20px;color:var(--mut);margin-top:18px">Lei 8.666/93 como norma geral, e-mail truncado, sem privacidade, sem área do cliente.</p></div>
+<div><p style="font-size:22px;color:var(--gold);margin-bottom:16px">Proposta</p><img src="shots/site-novo.jpg" style="width:100%;border-radius:14px;border:1px solid var(--gold);display:block;box-shadow:0 40px 100px #000"><p style="font-size:20px;color:#d9d8d3;margin-top:18px">Lei 14.133/2021, uma página por área, conteúdos, treinamentos, WhatsApp, área do cliente, LGPD e SEO.</p></div></div></div></section>
+
+<!-- seo -->
+<section class="s"><div class="bg" style="background-image:url('https://images.unsplash.com/photo-1794295508973-5d4ebe66ce0b?auto=format&fit=crop&w=2400&q=80')"></div><div class="sh l"></div><div class="mark"><b>LZ</b></div><div class="pg">19</div>
+<div class="c mid"><p class="eb">Incluso no pacote · SEO</p><h2>Encontrado no Google.</h2><p class="lead">Site preparado para aparecer de forma orgânica para quem procura advogado de licitações, Tribunal de Contas ou contrato administrativo.</p>
+<div class="list" style="max-width:1150px;margin-top:40px"><div><i>—</i>Uma página para cada área de atuação, escrita para as buscas</div><div><i>—</i>Perfil da empresa no Google, com endereço e mapa</div><div><i>—</i>Dados estruturados, mapa do site e Search Console</div><div><i>—</i>Artigos e conteúdos jurídicos publicados pela equipe</div></div></div></section>
+
+<!-- 16 benchmarking -->
+<section class="s"><div class="mark"><b>LZ</b></div><div class="pg">20</div>
+<div class="c mid"><p class="eb">Referências</p><h2>O melhor do mercado, adaptado à Lanzoni.</h2>
+<div class="ref"><div><b>Clio · HighQ</b><span>Portal e colaboração com o cliente</span></div><div><b>iManage · NetDocuments</b><span>Gestão documental segura</span></div><div><b>Intapp</b><span>Entrada de clientes e conflitos</span></div><div><b>Harvey · Legora</b><span>IA jurídica com revisão humana</span></div><div><b>Projuris · Legal One</b><span>Andamentos e publicações no Brasil</span></div><div><b>ServiceNow · Salesforce</b><span>Chamados com prazo e relacionamento</span></div></div>
+<p class="lead" style="font-size:26px;color:var(--mut)">Nada copiado: as melhores práticas aplicadas à realidade do escritório.</p></div></section>
+
+<!-- precisamos -->
+<section class="s" style="background:radial-gradient(ellipse at 20% 30%,#17150f,#0a0a0b 60%)"><div class="mark"><b>LZ</b></div><div class="pg">21</div>
+<div class="c mid"><p class="eb">Construção conjunta</p><h2>O que vamos precisar do escritório.</h2>
+<p class="lead" style="max-width:1400px">Algumas definições e informações serão apresentadas ao escritório conforme o desenvolvimento avança, fase a fase.</p>
+<div class="cols c3" style="margin-top:60px"><div class="col"><h3>Decisões</h3><p>Escolha da identidade, aprovação dos textos do site, regras de honorários e do monitoramento.</p></div><div class="col"><h3>Infraestrutura e acessos</h3><p>Um VPS e um servidor conectável ao site e ao sistema, além de domínio, e-mail, redes sociais e WhatsApp Business oficial.</p></div><div class="col"><h3>Informações</h3><p>Equipe e perfis, regras de distribuição, clientes, processos, contratos, modelos e teses.</p></div></div></div></section>
+
+<!-- 17 implantacao -->
+<section class="s" style="background:radial-gradient(ellipse at 70% 30%,#16140f,#0a0a0b 60%)"><div class="mark"><b>LZ</b></div><div class="pg">22</div>
+<div class="c top" style="padding-top:150px"><p class="eb">Cronograma</p><h2>Plataforma completa em 16 semanas.</h2>
+<div class="gt"><div class="wk"><i></i><div><span style="left:2.27%">S1</span><span style="left:15.91%">S4</span><span style="left:34.09%">S8</span><span style="left:52.27%">S12</span><span style="left:70.45%">S16</span><span style="left:88.64%">S20</span></div></div><div class="r"><span>Imersão e diagnóstico</span><div class="tr"><i class="b" style="left:0.00%;width:9.09%"></i></div></div><div class="r"><span>Identidade e novo site com SEO</span><div class="tr"><i class="b" style="left:4.55%;width:18.18%"></i></div></div><div class="r"><span>Portal do cliente, chamados e WhatsApp</span><div class="tr"><i class="b" style="left:13.64%;width:27.27%"></i></div></div><div class="r"><span>Operação interna: processos, prazos, fluxos e documentos</span><div class="tr"><i class="b" style="left:31.82%;width:27.27%"></i></div></div><div class="r"><span>IA, andamentos explicados, painel e mapa</span><div class="tr"><i class="b" style="left:50.00%;width:18.18%"></i></div></div><div class="r"><span>Testes, treinamento da equipe e entrada em produção</span><div class="tr"><i class="b" style="left:63.64%;width:9.09%"></i></div></div><div class="r"><span style="color:var(--gold)">Opcional · monitoramento do cliente (TCU e TCE-SP primeiro)</span><div class="tr"><i class="b o" style="left:72.73%;width:27.27%"></i></div></div></div>
+<div class="ms"><div><b>Semana 5</b><span>Site no ar</span></div><div><b>Semana 10</b><span>Portal do cliente em uso</span></div><div><b>Semana 16</b><span>Plataforma completa</span></div><div><b>~4 meses</b><span>do início à plataforma completa</span></div></div></div>
+<p class="note">Prazos contados a partir da entrega dos acessos e informações pelo escritório (VPS, servidor, domínio e WhatsApp Business). Cada fase entra em uso antes da próxima.</p></section>
+
+<!-- incluso -->
+<section class="s" style="background:radial-gradient(ellipse at 25% 40%,#17150f,#0a0a0b 62%)"><div class="mark"><b>LZ</b></div><div class="pg">23</div>
+<div class="c mid"><p class="eb">O pacote</p><h2>O que está incluso.</h2>
+<div class="cols c2 tight" style="grid-template-columns:1.25fr 1fr;gap:80px;margin-top:40px"><div class="list" style="margin-top:0"><div><i>✓</i>Novo site institucional com SEO</div><div><i>✓</i>Portal do cliente e central de chamados</div><div><i>✓</i>Atendimento pelo WhatsApp</div><div><i>✓</i>Ambiente interno da equipe</div><div><i>✓</i>Painel dos sócios e mapa de atuação nacional</div><div><i>✓</i>IA jurídica, segurança, auditoria e LGPD</div><div><i>✓</i>Identidade escolhida pelos sócios</div></div>
+<div><div class="col"><h3>Opcional</h3><p>Monitoramento do cliente: contratos, judiciário, sanções, multas, publicações, imprensa, Tribunais de Contas e certidões. Ativado por cliente.</p></div><div class="col" style="margin-top:48px"><h3>Totalmente moldável</h3><p>Nada é pacote fechado. Cada módulo entra, sai ou muda conforme a necessidade da LZ e a forma como o escritório compete no mercado.</p></div></div></div></div></section>
+
+<!-- investimento -->
+<section class="s" style="background:radial-gradient(ellipse at 75% 40%,#1a1712,#0a0a0b 62%)"><div class="mark"><b>LZ</b></div><div class="pg">24</div>
+<div class="c mid"><p class="eb">Investimento</p><h2 style="max-width:1600px">Uma plataforma própria. Sem mensalidade por usuário.</h2>
+<div class="inv"><div class="mk"><p style="font-size:20px;color:var(--gold);margin-bottom:6px">Referências de mercado</p><div><b>R$ 151 mil a R$ 500 mil</b><span>sistema sob medida de porte médio, com 25 a 40 telas</span></div><div><b>a partir de R$ 5.000/mês</b><span>software jurídico pronto, no plano para grandes escritórios</span></div></div>
+<div class="px"><p style="color:var(--gold);font-size:20px;margin-bottom:14px">Proposta para a Lanzoni</p><b>R$ 35.000</b><p>em 10 parcelas de R$ 3.500</p><div class="ln"></div><b style="font-size:84px">R$ 750<span style="font-size:34px;color:var(--mut)"> /mês</span></b><p>manutenção, suporte e evolução contínua</p></div></div></div>
+<p class="note">Referências: faixa publicada pela UDS Tecnologia para sistemas sob medida; plano Big Offices da ADVBOX. Não incluídos: VPS e servidor do site e do sistema, contratados pelo escritório, e tarifas de terceiros (API oficial do WhatsApp, IA, captura de publicações, assinatura eletrônica), cobradas conforme o uso.</p></section>
+
+<!-- 18 fecho -->
+<section class="s"><div class="bg" style="background-image:url('https://images.unsplash.com/photo-1749092042994-618ea2d25c87?auto=format&fit=crop&w=2400&q=80')"></div><div class="sh b"></div>
+<div class="mark"><b>LZ</b>LANZONI ADVOCACIA<br>&amp; ASSESSORIA JURÍDICA</div>
+<div class="c"><p class="eb">Próximo passo</p><h1 style="font-size:120px">Escolher a identidade.</h1><p class="lead">Demonstração ao vivo do protótipo e escolha da marca pelos sócios.</p><div><a class="url" href="https://carlos09091988.github.io/lanzoni-prototipo/">carlos09091988.github.io/lanzoni-prototipo</a></div><p style="margin-top:60px;font-size:22px;color:var(--mut);letter-spacing:.04em">Desenvolve Estratégias Empresariais</p></div></section>
+
+</body>
+</html>

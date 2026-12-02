@@ -1,0 +1,23 @@
+name: Gerar apresentação
+on:
+  push:
+    paths: ['deck/index.html', 'deck/build.mjs', 'index.html', 'site/index.html', '.github/workflows/deck.yml']
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 20 }
+      - run: npm i playwright@1.47.2 && npx playwright install --with-deps chromium
+      - run: sudo apt-get install -y fonts-noto-color-emoji >/dev/null || true
+      - run: node deck/build.mjs
+      - run: |
+          git config user.name "Carlos09091988"
+          git config user.email "Carlos09091988@users.noreply.github.com"
+          git add deck/shots deck/Projeto-Lanzoni-Apresentacao.pdf
+          git commit -m "Apresentação atualizada [skip ci]" || exit 0
+          git push
